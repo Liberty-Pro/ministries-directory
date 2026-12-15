@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Ministries Directory</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="mast">
+  <div class="wrap">
+    <div>
+      <p class="kicker">Parish ministries</p>
+      <h1>Ministries Directory</h1>
+      <p class="sub" id="sub"></p>
+    </div>
+    <button class="theme" id="theme" type="button" title="Switch light / dark">Theme</button>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="row1">
+      <label class="search">
+        <span class="ico" aria-hidden="true">&#128269;</span>
+        <input id="q" type="search" placeholder="Search a ministry, person, phone or email" autocomplete="off" aria-label="Search">
+        <button class="clear" id="clear" type="button" aria-label="Clear search" hidden>&times;</button>
+      </label>
+      <nav class="tabs" aria-label="Views">
+        <a href="#ministries" data-view="ministries">Ministries<span class="n" id="n-m"></span></a>
+        <a href="#people" data-view="people">People<span class="n" id="n-p"></span></a>
+        <a href="#councils" data-view="councils">Councils</a>
+        <a href="#issues" data-view="issues">Data check<span class="n" id="n-i"></span></a>
+      </nav>
+    </div>
+    <div class="chips" id="chips" aria-label="Filter by category"></div>
+  </div>
+</div>
+
+<main class="wrap" id="main"></main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

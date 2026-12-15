@@ -1,0 +1,4 @@
+# The source spreadsheet stays local (it has extra sheets and columns not shown on the page).
+private/
+# Local preview settings
+.claude/
