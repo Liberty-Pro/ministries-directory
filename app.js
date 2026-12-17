@@ -1,5 +1,5 @@
-// Ministries Directory: renders window.DIRECTORY (from data.js, built by build_data.py) into four
-// views chosen by the URL hash: #ministries, #people, #councils, #issues. Deep links:
+// Ministries Directory: renders window.DIRECTORY (from data.js, built by build_data.py) into five
+// views chosen by the URL hash: #ministries, #people, #councils, #mass, #issues. Deep links:
 // #m-<slug> opens a ministry card, #p-<slug> opens a person card.
 (function () {
   "use strict";
@@ -58,7 +58,7 @@
     (email ? `<a class="act" href="mailto:${esc(email)}" title="Email ${esc(email)}" aria-label="Email">${ICON.mail}</a>` : "");
 
   // ---------- state ----------
-  const state = { view: "ministries", q: "", cat: null, openOnly: false };
+  const state = { view: "ministries", q: "", cat: null, openOnly: false, sched: "", role: "" };
   const qInput = $("#q"), clearBtn = $("#clear");
 
   // Highlight search words inside already-escaped text.
@@ -100,8 +100,61 @@
     </article>`;
   }
 
+  // ---------- Mass teams (lectors / extraordinary ministers / ushers) ----------
+  const MASS = D.mass || [];
+  const MASS_ROLES = ["Lectors", "Extraordinary Ministers", "Ushers"];
+  const ROLE_COLOR = { "Lectors": "#1f6fb2", "Extraordinary Ministers": "#2f8450", "Ushers": "#c2571d" };
+  const ROLE_ONE = { "Lectors": "Lector", "Extraordinary Ministers": "Extraordinary Minister", "Ushers": "Usher" };
+  // Where else each person serves in the same role, so "also Sunday 9am" can be shown.
+  const massElsewhere = new Map();
+  MASS.forEach((s) => MASS_ROLES.forEach((r) => (s.roles[r] || []).forEach((p) => {
+    const k = r + "|" + key(p.name); if (!massElsewhere.has(k)) massElsewhere.set(k, []);
+    massElsewhere.get(k).push(s.short);
+  })));
+  const massPeople = new Set(MASS.flatMap((s) => MASS_ROLES.flatMap((r) => (s.roles[r] || []).map((p) => key(p.name)))));
+
+  function massRow(p, role, sched) {
+    const also = (massElsewhere.get(role + "|" + key(p.name)) || []).filter((n) => n !== sched.short);
+    const det = [p.phone && `<a href="tel:+1${digits(p.phone)}">${hl(p.phone)}</a>`, p.email && `<a href="mailto:${esc(p.email)}">${hl(p.email)}</a>`].filter(Boolean).join("");
+    return `<div class="person">
+      <div><div class="nm">${hl(p.name)}</div>
+        ${(!p.trained || also.length) ? `<div class="rl">${p.trained ? "" : '<span class="untrained">Not yet trained</span>'}${!p.trained && also.length ? " · " : ""}${also.length ? "Also " + esc(also.join(", ")) : ""}</div>` : ""}</div>
+      <div class="acts">${actions(p.phone, p.email)}</div>
+      ${det ? `<div class="det">${det}</div>` : ""}
+    </div>`;
+  }
+  function renderMass() {
+    if (!MASS.length) return '<p class="empty">No Mass team rosters in the data. Add private/LectEmUs_Dir.xlsx and run <code>python build_data.py</code>.</p>';
+    const blocks = MASS.filter((s) => !state.sched || s.short === state.sched).map((s) => {
+      const cards = MASS_ROLES.filter((r) => !state.role || r === state.role).map((r) => {
+        const all = s.roles[r] || [];
+        const list = all.filter((p) => matches([p.name, p.phone, p.email, r].join(" ")));
+        return { r, all, list };
+      }).filter((c) => c.all.length && c.list.length);
+      const total = cards.reduce((n, c) => n + c.list.length, 0);
+      return { s, cards, total };
+    }).filter((b) => b.cards.length);
+    if (!blocks.length) return `<p class="empty">No one matches${state.q ? ` “${esc(state.q)}”` : ""}.</p>`;
+    return `<p class="count">${massPeople.size} people serve across these teams. Lectors, extraordinary ministers and ushers are listed by Mass, A to Z by last name.</p>` +
+      blocks.map(({ s, cards }) => `<h2 class="group" id="mass-${slug(s.short)}">${esc(s.name)}</h2>
+        <div class="grid mass">${cards.map(({ r, all, list }) => `<article class="card" style="--c:${ROLE_COLOR[r]}">
+          <h3>${esc(r)} <span class="n">${list.length === all.length ? all.length : list.length + " of " + all.length}</span></h3>
+          <div class="cat">${all.filter((p) => p.trained).length} of ${all.length} trained</div>
+          ${list.map((p) => massRow(p, r, s)).join("")}</article>`).join("")}</div>`).join("");
+  }
+
   function renderChips() {
     const chips = $("#chips");
+    if (state.view === "mass" && MASS.length) {
+      chips.hidden = false;
+      chips.innerHTML =
+        `<button class="chip" type="button" data-ms="" aria-pressed="${!state.sched}">All Masses</button>` +
+        MASS.map((s) => `<button class="chip" type="button" data-ms="${esc(s.short)}" aria-pressed="${state.sched === s.short}">${esc(s.short)}</button>`).join("") +
+        `<span class="chipsep" aria-hidden="true"></span>` +
+        `<button class="chip" type="button" data-mr="" aria-pressed="${!state.role}">All roles</button>` +
+        MASS_ROLES.map((r) => `<button class="chip" type="button" data-mr="${esc(r)}" style="--c:${ROLE_COLOR[r]}" aria-pressed="${state.role === r}"><span class="sw"></span>${esc(r)}</button>`).join("");
+      return;
+    }
     if (state.view !== "ministries") { chips.hidden = true; return; }
     chips.hidden = false;
     const openCount = D.ministries.filter((m) => m.open).length;
@@ -170,7 +223,7 @@
   function render() {
     document.querySelectorAll(".tabs a").forEach((a) => a.setAttribute("aria-current", a.dataset.view === state.view ? "page" : "false"));
     renderChips();
-    main.innerHTML = { ministries: renderMinistries, people: renderPeople, councils: renderCouncils, issues: renderIssues }[state.view]();
+    main.innerHTML = { ministries: renderMinistries, people: renderPeople, councils: renderCouncils, mass: renderMass, issues: renderIssues }[state.view]();
   }
 
   // ---------- routing ----------
@@ -184,7 +237,7 @@
       state.view = "people"; state.q = ""; qInput.value = ""; clearBtn.hidden = true;
       render(); flash(document.getElementById(h));
     } else {
-      state.view = ["ministries", "people", "councils", "issues"].includes(h) ? h : "ministries";
+      state.view = ["ministries", "people", "councils", "mass", "issues"].includes(h) ? h : "ministries";
       render(); window.scrollTo({ top: 0 });
     }
   }
@@ -200,6 +253,8 @@
   });
   $("#chips").addEventListener("click", (e) => {
     const b = e.target.closest(".chip"); if (!b) return;
+    if (b.dataset.ms !== undefined) { state.sched = b.dataset.ms; render(); return; }
+    if (b.dataset.mr !== undefined) { state.role = state.role === b.dataset.mr ? "" : b.dataset.mr; render(); return; }
     if (b.dataset.open) { state.openOnly = !state.openOnly; state.cat = null; }
     else { const c = b.dataset.cat || null; state.cat = state.cat === c ? null : c; state.openOnly = false; }
     render();
@@ -224,6 +279,7 @@
   $("#sub").textContent = `${D.ministries.length} ministries · ${peopleList.length} people · ${openN} needing a leader · from “${D.source}”, updated ${D.built}`;
   $("#n-m").textContent = D.ministries.length;
   $("#n-p").textContent = peopleList.length;
+  $("#n-t").textContent = massPeople.size || "";
   $("#n-i").textContent = (D.issues || []).length || "";
 
   route();

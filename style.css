@@ -144,3 +144,9 @@ mark { background: #ffe58a; color: inherit; border-radius: 2px; }
 html, body { overflow-x: clip; }
 .card, .pcard, .person > div, .det { min-width: 0; overflow-wrap: anywhere; }
 @media (max-width: 420px) { .tabs a { padding: 7px 8px; font-size: 13px; } .tabs .n { display: none; } }
+
+/* Mass Teams tab: one card per role under each Mass, three across on wide screens. */
+.grid.mass { grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); align-items: start; }
+.card h3 .n { font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 6px; }
+.untrained { color: var(--wait-text); background: var(--wait-bg); border: 1px solid var(--wait-line); border-radius: 999px; padding: 0 7px; font-size: 11px; }
+.chipsep { width: 1px; background: var(--line); margin: 2px 4px; }

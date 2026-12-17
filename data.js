@@ -2,7 +2,7 @@
 // spreadsheet and re-run: python build_data.py
 window.DIRECTORY = {
  "source": "Ministries Master List.xlsx",
- "built": "December 15, 2026",
+ "built": "December 17, 2026",
  "ministries": [
   {
    "name": "A.C.T.S. Mens English",
@@ -2260,6 +2260,588 @@ window.DIRECTORY = {
    "type": "Two similar categories",
    "who": "Faith Formation / Formation Ministry",
    "detail": "Shown as separate groups. Merge them in the sheet if they are the same."
+  }
+ ],
+ "mass": [
+  {
+   "name": "Saturday 5:00PM Mass",
+   "short": "Saturday 5pm",
+   "roles": {
+    "Lectors": [
+     {
+      "name": "Anastasia Anderson",
+      "phone": "(541) 840-5530",
+      "email": "stasiaanderson63@gmail.com",
+      "trained": true
+     },
+     {
+      "name": "Corlyn Caspers",
+      "phone": "(541) 331-4649",
+      "email": "",
+      "trained": false
+     },
+     {
+      "name": "Melinda Donnelly",
+      "phone": "(541) 499-1582",
+      "email": "melindaud@outlook.com",
+      "trained": false
+     },
+     {
+      "name": "Jennifer Dooms",
+      "phone": "(541) 261-4376",
+      "email": "doomsjennifer@yahoo.com",
+      "trained": false
+     },
+     {
+      "name": "Mark Edinger",
+      "phone": "(541) 664-1012",
+      "email": "fishmark@charter.net",
+      "trained": true
+     },
+     {
+      "name": "Kevin Fecteau",
+      "phone": "(210) 382-1287",
+      "email": "kevinfecteau@yahoo.com",
+      "trained": true
+     },
+     {
+      "name": "Michael Henry",
+      "phone": "(541) 608-2795",
+      "email": "denyce.henry@verizon.new",
+      "trained": true
+     },
+     {
+      "name": "Sandy Luebrecht",
+      "phone": "(541) 665-2753",
+      "email": "luebrecht59@charter.net",
+      "trained": true
+     },
+     {
+      "name": "Teri McArthur",
+      "phone": "(541) 621-8666",
+      "email": "t.mcarthur99@gmail.com",
+      "trained": false
+     },
+     {
+      "name": "Jerry Pendzick",
+      "phone": "(619) 823-2129",
+      "email": "jvhir2u@charter.net",
+      "trained": true
+     },
+     {
+      "name": "Becky Schlosser",
+      "phone": "(541) 646-2701",
+      "email": "",
+      "trained": false
+     },
+     {
+      "name": "Adrian Snyder",
+      "phone": "(541) 646-0065",
+      "email": "snyder.adrian@gmail.com",
+      "trained": true
+     },
+     {
+      "name": "Patty Vanikiotis",
+      "phone": "(509) 670-6284",
+      "email": "p_vanikiotis@hotmail.com",
+      "trained": true
+     },
+     {
+      "name": "Irene Vaughn",
+      "phone": "(541) 664-2517",
+      "email": "",
+      "trained": true
+     }
+    ],
+    "Extraordinary Ministers": [
+     {
+      "name": "Anastasia Anderson",
+      "phone": "(541) 840-5530",
+      "email": "stasiaanderson63@gmail.com",
+      "trained": true
+     },
+     {
+      "name": "Jerry Bourgeois",
+      "phone": "(541) 821-2898",
+      "email": "nerry@charter.net",
+      "trained": true
+     },
+     {
+      "name": "Melinda Donnelly",
+      "phone": "(541) 499-1582",
+      "email": "melindaud@outlook.com",
+      "trained": false
+     },
+     {
+      "name": "Mark Edinger",
+      "phone": "(541) 664-1012",
+      "email": "fishmark@charter.net",
+      "trained": true
+     },
+     {
+      "name": "Dave Erickson",
+      "phone": "(541) 890-3392",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Theresa Erickson",
+      "phone": "(541) 890-3392",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Denyce Henry",
+      "phone": "(541) 608-2795",
+      "email": "denyce.henry@verizon.new",
+      "trained": true
+     },
+     {
+      "name": "Michael Henry",
+      "phone": "(541) 608-2795",
+      "email": "denyce.henry@verizon.new",
+      "trained": true
+     },
+     {
+      "name": "Jane Horton",
+      "phone": "(541) 778-4796",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Gerene Leffingwell",
+      "phone": "(541) 826-4539",
+      "email": "gereneleffingwell@gmail.com",
+      "trained": true
+     },
+     {
+      "name": "Sandy Luebrecht",
+      "phone": "(541) 665-2753",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Micah Michaelis",
+      "phone": "(541) 301-2933",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Adrian Snyder",
+      "phone": "(541) 646-0065",
+      "email": "snyder.adrian@gmail.com",
+      "trained": true
+     },
+     {
+      "name": "Katie Snyder",
+      "phone": "(541) 646-2042",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Mary Thomas",
+      "phone": "(541) 841-4272",
+      "email": "rafterhtoo@gmail.com",
+      "trained": false
+     },
+     {
+      "name": "Irene Vaughn",
+      "phone": "(541) 664-2517",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Kathy Zubrod",
+      "phone": "(541) 423-5464",
+      "email": "",
+      "trained": false
+     }
+    ],
+    "Ushers": [
+     {
+      "name": "Jim Betschart",
+      "phone": "(541) 499-9117",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Patrick Borovansky",
+      "phone": "(541) 499-4021",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Kellie Childs",
+      "phone": "(541) 261-0697",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Cathy Cooper",
+      "phone": "(541) 899-3182",
+      "email": "diane0655@sbcglobal.net",
+      "trained": true
+     },
+     {
+      "name": "Melinda Donnelly",
+      "phone": "(541) 499-1582",
+      "email": "melindaud@outlook.com",
+      "trained": true
+     },
+     {
+      "name": "Denyce Henry",
+      "phone": "(541) 608-2795",
+      "email": "denyce.henry@verizon.new",
+      "trained": true
+     },
+     {
+      "name": "Michael Henry",
+      "phone": "(541) 608-2795",
+      "email": "denyce.henry@verizon.new",
+      "trained": true
+     },
+     {
+      "name": "Terry Lesser",
+      "phone": "(541) 601-9360",
+      "email": "tclesser@aol.com",
+      "trained": true
+     },
+     {
+      "name": "Jill Murphy",
+      "phone": "(208) 867-5521",
+      "email": "",
+      "trained": false
+     },
+     {
+      "name": "Melody O'Brien",
+      "phone": "(541) 826-8142",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Don O'Meara",
+      "phone": "(541) 973-4504",
+      "email": "",
+      "trained": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "Sunday 9:00AM Mass",
+   "short": "Sunday 9am",
+   "roles": {
+    "Lectors": [
+     {
+      "name": "Anastasia Anderson",
+      "phone": "(541) 840-5530",
+      "email": "stasiaanderson63@gmail.com",
+      "trained": true
+     },
+     {
+      "name": "Ali Aukusitino",
+      "phone": "(541) 261-7798",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Dorothy Compton",
+      "phone": "(541) 664-4620",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Sandy Dinius",
+      "phone": "(541) 944-4659",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Jennifer Dooms",
+      "phone": "(541) 261-4376",
+      "email": "doomsjennifer@yahoo.com",
+      "trained": false
+     },
+     {
+      "name": "Marty Edinger",
+      "phone": "(541) 664-1012",
+      "email": "martywwsor@yahoo.com",
+      "trained": true
+     },
+     {
+      "name": "Nick Ellis",
+      "phone": "(541) 864-9101",
+      "email": "nesovc@pm.me",
+      "trained": true
+     },
+     {
+      "name": "Kevin Fecteau",
+      "phone": "(210) 382-1287",
+      "email": "kevinfecteau@yahoo.com",
+      "trained": true
+     },
+     {
+      "name": "Michael Henry",
+      "phone": "(541) 608-2795",
+      "email": "denyce.henry@verizon.new",
+      "trained": true
+     },
+     {
+      "name": "Sandy Luebrecht",
+      "phone": "(541) 665-2753",
+      "email": "luebrecht59@charter.net",
+      "trained": true
+     },
+     {
+      "name": "Terry Marks",
+      "phone": "(541) 210-3840",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Jerry Pendzick",
+      "phone": "(619) 823-2129",
+      "email": "jvhir2u@charter.net",
+      "trained": true
+     },
+     {
+      "name": "Deidre Putnam",
+      "phone": "(559) 285-1707",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Becky Schlosser",
+      "phone": "(541) 646-2701",
+      "email": "",
+      "trained": false
+     },
+     {
+      "name": "Adrian Snyder",
+      "phone": "(541) 646-0065",
+      "email": "snyder.adrian@gmail.com",
+      "trained": true
+     },
+     {
+      "name": "Patty Vanikiotis",
+      "phone": "(509) 670-6284",
+      "email": "p_vanikiotis@hotmail.com",
+      "trained": true
+     }
+    ],
+    "Extraordinary Ministers": [
+     {
+      "name": "Anastasia Anderson",
+      "phone": "(541) 840-5530",
+      "email": "stasiaanderson63@gmail.com",
+      "trained": true
+     },
+     {
+      "name": "Ali Aukusitino",
+      "phone": "(541) 261-7798",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Jerry Bourgeois",
+      "phone": "(541) 821-2898",
+      "email": "nerry@charter.net",
+      "trained": true
+     },
+     {
+      "name": "Marty Edinger",
+      "phone": "(541) 664-1012",
+      "email": "martywwsor@yahoo.com",
+      "trained": true
+     },
+     {
+      "name": "Barbara Elias",
+      "phone": "(541) 261-2930",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Mark Elias",
+      "phone": "(541) 840-0612",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Dave Erickson",
+      "phone": "(541) 890-3392",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Theresa Erickson",
+      "phone": "(541) 890-3392",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Denyce Henry",
+      "phone": "(541) 608-2795",
+      "email": "denyce.henry@verizon.new",
+      "trained": true
+     },
+     {
+      "name": "Michael Henry",
+      "phone": "(541) 608-2795",
+      "email": "denyce.henry@verizon.new",
+      "trained": true
+     },
+     {
+      "name": "Tessie Hulsey",
+      "phone": "(541) 324-4225",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Gerene Leffingwell",
+      "phone": "(541) 826-4539",
+      "email": "gereneleffingwell@gmail.com",
+      "trained": true
+     },
+     {
+      "name": "Sandy Luebrecht",
+      "phone": "(541) 665-2753",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Terry Marks",
+      "phone": "(541) 210-3840",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Adrian Snyder",
+      "phone": "(541) 646-0065",
+      "email": "snyder.adrian@gmail.com",
+      "trained": true
+     },
+     {
+      "name": "Katie Snyder",
+      "phone": "(541) 646-2042",
+      "email": "",
+      "trained": true
+     }
+    ],
+    "Ushers": [
+     {
+      "name": "Leo Aukusitino",
+      "phone": "(541) 261-5880",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Barbara Bastendorff",
+      "phone": "(541) 227-1990",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Kathy Caughey",
+      "phone": "(541) 826-3595",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Francis Fischer",
+      "phone": "(541) 227-8399",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Jeff Gray",
+      "phone": "(541) 821-4415",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Gary Haas",
+      "phone": "(541) 826-4852",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Patrick Haas",
+      "phone": "(541) 727-2524",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Denyce Henry",
+      "phone": "(541) 608-2795",
+      "email": "denyce.henry@verizon.new",
+      "trained": true
+     },
+     {
+      "name": "Michael Henry",
+      "phone": "(541) 608-2795",
+      "email": "denyce.henry@verizon.new",
+      "trained": true
+     },
+     {
+      "name": "Don Krolak",
+      "phone": "(916) 225-0223",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Terry Lesser",
+      "phone": "(541) 601-9360",
+      "email": "tclesser@aol.com",
+      "trained": true
+     },
+     {
+      "name": "Larry Mullaly",
+      "phone": "(541) 664-2079",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Hunter Sandlin",
+      "phone": "(541) 630-0489",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Shirley Shelton",
+      "phone": "(530) 598-2303",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Kathy Sperie",
+      "phone": "(541) 613-6268",
+      "email": "",
+      "trained": true
+     },
+     {
+      "name": "Roger Sperie",
+      "phone": "(503) 799-4998",
+      "email": "",
+      "trained": true
+     }
+    ]
+   }
+  },
+  {
+   "name": "Off-Mass Shift Coverage",
+   "short": "Shift Cover",
+   "roles": {
+    "Lectors": [
+     {
+      "name": "Nick Ellis",
+      "phone": "(541) 864-9101",
+      "email": "nesovc@pm.me",
+      "trained": true
+     }
+    ],
+    "Extraordinary Ministers": [],
+    "Ushers": []
+   }
   }
  ]
 };
