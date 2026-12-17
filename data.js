@@ -2307,7 +2307,7 @@ window.DIRECTORY = {
      {
       "name": "Michael Henry",
       "phone": "(541) 608-2795",
-      "email": "denyce.henry@verizon.new",
+      "email": "denyce.henry@verizon.net",
       "trained": true
      },
      {
@@ -2393,13 +2393,13 @@ window.DIRECTORY = {
      {
       "name": "Denyce Henry",
       "phone": "(541) 608-2795",
-      "email": "denyce.henry@verizon.new",
+      "email": "denyce.henry@verizon.net",
       "trained": true
      },
      {
       "name": "Michael Henry",
       "phone": "(541) 608-2795",
-      "email": "denyce.henry@verizon.new",
+      "email": "denyce.henry@verizon.net",
       "trained": true
      },
      {
@@ -2491,13 +2491,13 @@ window.DIRECTORY = {
      {
       "name": "Denyce Henry",
       "phone": "(541) 608-2795",
-      "email": "denyce.henry@verizon.new",
+      "email": "denyce.henry@verizon.net",
       "trained": true
      },
      {
       "name": "Michael Henry",
       "phone": "(541) 608-2795",
-      "email": "denyce.henry@verizon.new",
+      "email": "denyce.henry@verizon.net",
       "trained": true
      },
      {
@@ -2583,7 +2583,7 @@ window.DIRECTORY = {
      {
       "name": "Michael Henry",
       "phone": "(541) 608-2795",
-      "email": "denyce.henry@verizon.new",
+      "email": "denyce.henry@verizon.net",
       "trained": true
      },
      {
@@ -2681,13 +2681,13 @@ window.DIRECTORY = {
      {
       "name": "Denyce Henry",
       "phone": "(541) 608-2795",
-      "email": "denyce.henry@verizon.new",
+      "email": "denyce.henry@verizon.net",
       "trained": true
      },
      {
       "name": "Michael Henry",
       "phone": "(541) 608-2795",
-      "email": "denyce.henry@verizon.new",
+      "email": "denyce.henry@verizon.net",
       "trained": true
      },
      {
@@ -2773,13 +2773,13 @@ window.DIRECTORY = {
      {
       "name": "Denyce Henry",
       "phone": "(541) 608-2795",
-      "email": "denyce.henry@verizon.new",
+      "email": "denyce.henry@verizon.net",
       "trained": true
      },
      {
       "name": "Michael Henry",
       "phone": "(541) 608-2795",
-      "email": "denyce.henry@verizon.new",
+      "email": "denyce.henry@verizon.net",
       "trained": true
      },
      {
