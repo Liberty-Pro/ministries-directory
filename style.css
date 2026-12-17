@@ -150,3 +150,10 @@ html, body { overflow-x: clip; }
 .card h3 .n { font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 6px; }
 .untrained { color: var(--wait-text); background: var(--wait-bg); border: 1px solid var(--wait-line); border-radius: 999px; padding: 0 7px; font-size: 11px; }
 .chipsep { width: 1px; background: var(--line); margin: 2px 4px; }
+/* One role picked: the card spans the full width and its people flow across three columns. */
+.grid.mass.one { grid-template-columns: 1fr; }
+.grid.mass.one .people-cols { column-count: 3; column-gap: 22px; }
+.grid.mass.one .person { break-inside: avoid; }
+.grid.mass.one .person:first-of-type { border-top: 1px dashed var(--line); }
+@media (max-width: 900px) { .grid.mass.one .people-cols { column-count: 2; } }
+@media (max-width: 560px) { .grid.mass.one .people-cols { column-count: 1; } }

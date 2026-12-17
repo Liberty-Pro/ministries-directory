@@ -137,10 +137,10 @@
     if (!blocks.length) return `<p class="empty">No one matches${state.q ? ` “${esc(state.q)}”` : ""}.</p>`;
     return `<p class="count">${massPeople.size} people serve across these teams. Lectors, extraordinary ministers and ushers are listed by Mass, A to Z by last name.</p>` +
       blocks.map(({ s, cards }) => `<h2 class="group" id="mass-${slug(s.short)}">${esc(s.name)}</h2>
-        <div class="grid mass">${cards.map(({ r, all, list }) => `<article class="card" style="--c:${ROLE_COLOR[r]}">
+        <div class="grid mass${state.role ? " one" : ""}">${cards.map(({ r, all, list }) => `<article class="card" style="--c:${ROLE_COLOR[r]}">
           <h3>${esc(r)} <span class="n">${list.length === all.length ? all.length : list.length + " of " + all.length}</span></h3>
           <div class="cat">${all.filter((p) => p.trained).length} of ${all.length} trained</div>
-          ${list.map((p) => massRow(p, r, s)).join("")}</article>`).join("")}</div>`).join("");
+          <div class="people-cols">${list.map((p) => massRow(p, r, s)).join("")}</div></article>`).join("")}</div>`).join("");
   }
 
   function renderChips() {
