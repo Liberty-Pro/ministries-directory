@@ -2,7 +2,7 @@
 // spreadsheet and re-run: python build_data.py
 window.DIRECTORY = {
  "source": "Ministries Master List.xlsx",
- "built": "December 17, 2026",
+ "built": "December 26, 2026",
  "ministries": [
   {
    "name": "A.C.T.S. Mens English",
@@ -971,7 +971,7 @@ window.DIRECTORY = {
      "title": "Director",
      "role": "",
      "phone": "(541) 821-5175",
-     "email": "fishmark@charter.net"
+     "email": "jerrykins4072@yahoo.com"
     }
    ],
    "notes": [],
@@ -1149,7 +1149,7 @@ window.DIRECTORY = {
      "title": "Director",
      "role": "",
      "phone": "(541) 821-5175",
-     "email": "fishmark@charter.net"
+     "email": "jerrykins4072@yahoo.com"
     }
    ],
    "notes": [],
@@ -1835,8 +1835,8 @@ window.DIRECTORY = {
    },
    {
     "name": "Mark Edinger",
-    "email": "fishmark@charter.net",
-    "phone": "(541) 601-9360",
+    "email": "jerrykins4072@yahoo.com",
+    "phone": "(541) 821-5175",
     "roles": [
      "Liturgical Committee",
      "Liturgical Ministry: Mass Lead 5pm + EMHC + Reader"
@@ -2163,11 +2163,6 @@ window.DIRECTORY = {
   },
   {
    "type": "Same phone, different names",
-   "who": "Terry Lesser / Mark Edinger",
-   "detail": "(541) 601-9360 is listed for each. Same person or household, or a typo?"
-  },
-  {
-   "type": "Same phone, different names",
    "who": "Maria Aranda / Maria Arianda",
    "detail": "(541) 821-1494 is listed for each. Same person or household, or a typo?"
   },
@@ -2215,11 +2210,6 @@ window.DIRECTORY = {
    "type": "Different emails",
    "who": "Jeff Lloyd",
    "detail": "Jeff@cascadefire.com (Choir 9:00 AM, Pastoral Council, PowerPoint Lead Sunday 9:00); acapella6@yahoo.com (Emails sheet)"
-  },
-  {
-   "type": "Different phone numbers",
-   "who": "Mark Edinger",
-   "detail": "(541) 821-5175 (Emails sheet, Lectors & Eucharist Ministers Sat 5:00, Mass Lead 5:00 PM); (541) 601-9360 (Pastoral Council)"
   },
   {
    "type": "Different emails",
@@ -2294,8 +2284,8 @@ window.DIRECTORY = {
      },
      {
       "name": "Mark Edinger",
-      "phone": "(541) 664-1012",
-      "email": "fishmark@charter.net",
+      "phone": "(541) 821-5175",
+      "email": "jerrykins4072@yahoo.com",
       "trained": true
      },
      {
@@ -2374,8 +2364,8 @@ window.DIRECTORY = {
      },
      {
       "name": "Mark Edinger",
-      "phone": "(541) 664-1012",
-      "email": "fishmark@charter.net",
+      "phone": "(541) 821-5175",
+      "email": "jerrykins4072@yahoo.com",
       "trained": true
      },
      {
